@@ -150,10 +150,10 @@ button, .btn { font: inherit; }
 .hero h1 {
   margin: 0;
   font-family: "Syne", sans-serif;
-  font-weight: 780;
+  font-weight: 700;
   font-size: clamp(3.4rem, 9vw, 7rem);
-  letter-spacing: -0.055em;
-  line-height: 0.92;
+  letter-spacing: -0.03em;
+  line-height: 1;
   max-width: 10ch;
   opacity: 0;
   animation: rise 0.95s ease forwards 0.22s;
